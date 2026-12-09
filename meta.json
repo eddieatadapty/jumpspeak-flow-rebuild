@@ -1,0 +1,76 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "It corrects you. It talks back. It scores you.",
+      "paywall_opens_on": "Premium AI, after their first sentence is scored",
+      "note": "asks only “How much Spanish do you know?” and lets them say one sentence before the sign-up"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Practice the phrases before your next conversation",
+      "paywall_opens_on": "Premium AI, 3 months, after a role-play where they say “¿Puedes hablar un poco más despacio?”",
+      "note": "asks “Which conversation do you want to be ready for?” and shows the next 3 weeks"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "hellotalk",
+      "headline": "Video chats with human-like avatars",
+      "paywall_opens_on": "your comparison table above Premium and Premium AI, after a first hello with Emma",
+      "note": "asks only “What language do you want to learn?”"
+    }
+  ],
+  "prices": {
+    "yearly": "$179.00 (Premium AI), $79.99 (Premium)",
+    "quarterly": "$89.99 (Premium AI, $29.99/month as the plan sheet shows it), $49.99 (Premium, $16.66/month)",
+    "offer": "$59.99 a year, 25% off Premium",
+    "trial": "none",
+    "source": "US App Store in-app purchases, checked 9 December 2026 (Premium AI $179.00 and $89.99, Premium $79.99, $49.99 and $59.99); periods and per-month figures from the plan sheet and offer in the ScreensDesign recording, May 2026 (Premium AI read $178.99 a year there; $89.99 for 3 months shows as $29.99/month)"
+  },
+  "today": {
+    "text": "every install opens on the same welcome, then a language, eight goals and a name, email and password form before a word is spoken, and a paywall with Premium AI preselected at $178.99 a year",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "How much Spanish do you know?",
+    "Which conversation do you want to be ready for?",
+    "What language do you want to learn?"
+  ],
+  "paywall": {
+    "headline": "Keep the tutor that talks back",
+    "uses_answers": true
+  },
+  "rebuild": "each ad opens its own first launch: one question, one sentence spoken before the sign-up, plan cards that say which has the AI Tutor and what it renews at, and the $59.99 offer without a countdown",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Open on the ad’s promise and ask one question",
+      "screen": "Arrive",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 2,
+      "title": "Let them speak before the sign-up",
+      "screen": "First win",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 3,
+      "title": "Say which plan has the AI Tutor",
+      "screen": "Paywall",
+      "outcome": "ARPU +5–10%"
+    },
+    {
+      "n": 4,
+      "title": "Say what it renews at, and remind them",
+      "screen": "Paywall",
+      "outcome": "renewals kept +3–8%"
+    },
+    {
+      "n": 5,
+      "title": "If they close, the cheaper plan without the clock",
+      "screen": "If they close",
+      "outcome": "CR +3–8%"
+    }
+  ]
+}
